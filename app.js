@@ -25,3 +25,16 @@ function actualizarListaAmigos() {
         lista.appendChild(li);
     });
 }
+
+// Escribe una función que seleccione de manera aleatoria uno de los nombres almacenados en el array amigos. Usa Math.random() y Math.floor() para obtener un índice aleatorio.
+function sortearAmigo() {
+    if(amigos.length > 0) {
+        let resultado = document.getElementById('resultado');
+        // Selecciona un índice aleatorio entre 0 y la longitud del array amigos menos 1
+        let indiceAleatorio = Math.floor(Math.random() * amigos.length);
+        let amigoSeleccionado = amigos[indiceAleatorio];
+
+        resultado.innerHTML = '';
+        resultado.textContent = 'El amigo secreto es: ' + amigoSeleccionado;
+    }
+}
