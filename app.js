@@ -11,6 +11,17 @@ function agregarAmigo() {
     {
         amigos.push(amigoInput.value);
         amigoInput.value = '';
+        
+        actualizarListaAmigos();
     }
+}
 
+function actualizarListaAmigos() {
+    let lista = document.getElementById('listaAmigos');
+    lista.innerHTML = '';
+    amigos.forEach(function(amigo) {
+        let li = document.createElement('li');
+        li.textContent = amigo;
+        lista.appendChild(li);
+    });
 }
