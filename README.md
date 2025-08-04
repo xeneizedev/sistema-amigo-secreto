@@ -32,7 +32,7 @@ Una aplicación web simple y divertida para organizar un sorteo de amigo secreto
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/xeneizedev/amigo-secreto.git
+   git clone https://github.com/xeneizedev/sistema-amigo-secreto.git
 2. Abre el archivo index.html en tu navegador.
 3. ¡Empieza a agregar nombres y realiza el sorteo!
 
